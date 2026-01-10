@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Grohair-Tenkasi/static/css/main.9a915e5a.css",
-    "main.js": "/Grohair-Tenkasi/static/js/main.34cd7f37.js",
+    "main.js": "/Grohair-Tenkasi/static/js/main.83533fcc.js",
     "static/media/s1.png": "/Grohair-Tenkasi/static/media/s1.b67f4173ea9ca14b5c65.png",
     "static/media/s2.png": "/Grohair-Tenkasi/static/media/s2.a4baaaa15da79759b137.png",
     "static/media/Logo.png": "/Grohair-Tenkasi/static/media/Logo.79b7482907c08460ab8d.png",
@@ -28,10 +28,10 @@
     "static/media/s5.jpeg": "/Grohair-Tenkasi/static/media/s5.a9ef26dbe28b5751fd83.jpeg",
     "index.html": "/Grohair-Tenkasi/index.html",
     "main.9a915e5a.css.map": "/Grohair-Tenkasi/static/css/main.9a915e5a.css.map",
-    "main.34cd7f37.js.map": "/Grohair-Tenkasi/static/js/main.34cd7f37.js.map"
+    "main.83533fcc.js.map": "/Grohair-Tenkasi/static/js/main.83533fcc.js.map"
   },
   "entrypoints": [
     "static/css/main.9a915e5a.css",
-    "static/js/main.34cd7f37.js"
+    "static/js/main.83533fcc.js"
   ]
 }
