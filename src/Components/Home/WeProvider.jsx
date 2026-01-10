@@ -90,7 +90,7 @@ const Section = () => {
             mx: { xs: "auto", md: 0 },
           }}
         >
-          At our Didugul center, you’ll find the best of science, technology,
+          At our Tenkasi center, you’ll find the best of science, technology,
           and personalized care. Whether it’s hair thinning, pigmentation
           issues, premature aging, or any other concern—you’ll find solutions
           tailored just for you, backed by trusted professionals.
