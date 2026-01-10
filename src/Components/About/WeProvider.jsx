@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import { Box, Typography, useTheme, useMediaQuery } from "@mui/material";
-import AboutImg from "../Images/1.jpg"
+import AboutImg from "../Images/about.jpg"
 import AOS from "aos";
 import "aos/dist/aos.css";
 
@@ -158,7 +158,8 @@ const Section = () => {
           src={AboutImg}
           alt="About Girl"
           sx={{
-            width: "90%",
+            width: "100%",
+            borderRadius:10,
             height: "100%",
             mt: -0.5,
             objectFit: "cover",
